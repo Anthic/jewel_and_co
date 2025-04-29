@@ -1,0 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Italiana&display=swap");
+@import "tailwindcss";
+@plugin "daisyui";
+.body {
+  font-family: "Italiana", sans-serif;
+}
